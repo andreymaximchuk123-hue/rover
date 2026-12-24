@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Схема робота-вездехода по исходному фото">
+  <rect width="640" height="420" fill="#f4f4f0"/>
+  <g stroke="#151515" stroke-width="3" fill="none">
+    <path d="M20 350 H620" stroke-dasharray="8 8"/>
+  </g>
+  
+  <ellipse cx="205" cy="342" rx="62" ry="14" fill="#d8d8d2"/>
+  <ellipse cx="455" cy="342" rx="62" ry="14" fill="#d8d8d2"/>
+  
+  <g>
+    <circle cx="205" cy="300" r="56" fill="#222"/>
+    <circle cx="205" cy="300" r="30" fill="#8a8f98" stroke="#151515" stroke-width="4"/>
+    <circle cx="205" cy="300" r="10" fill="#222"/>
+    <circle cx="455" cy="300" r="56" fill="#222"/>
+    <circle cx="455" cy="300" r="30" fill="#8a8f98" stroke="#151515" stroke-width="4"/>
+    <circle cx="455" cy="300" r="10" fill="#222"/>
+  </g>
+  
+  <g stroke="#111" stroke-width="8">
+    <path d="M166 262 l18 18 M205 244 v22 M244 262 l-18 18 M166 338 l18 -18 M205 356 v-22 M244 338 l-18 -18"/>
+    <path d="M416 262 l18 18 M455 244 v22 M494 262 l-18 18 M416 338 l18 -18 M455 356 v-22 M494 338 l-18 -18"/>
+  </g>
+  
+  <path d="M150 250 L500 250 L530 288 L120 288 Z" fill="#ffc700" stroke="#151515" stroke-width="4"/>
+  <path d="M190 250 L215 250 L205 288 L175 288 Z" fill="#151515"/>
+  <path d="M255 250 L280 250 L275 288 L245 288 Z" fill="#151515"/>
+  <path d="M320 250 L345 250 L345 288 L315 288 Z" fill="#151515"/>
+  <path d="M385 250 L410 250 L415 288 L385 288 Z" fill="#151515"/>
+  <path d="M450 250 L475 250 L485 288 L455 288 Z" fill="#151515"/>
+  
+  <rect x="110" y="268" width="18" height="24" fill="#8a8f98" stroke="#151515" stroke-width="3"/>
+  <rect x="528" y="268" width="18" height="24" fill="#8a8f98" stroke="#151515" stroke-width="3"/>
+  
+  <rect x="308" y="206" width="16" height="46" fill="#8a8f98" stroke="#151515" stroke-width="3"/>
+  <rect x="272" y="156" width="88" height="54" rx="6" fill="#f2f2ec" stroke="#151515" stroke-width="4"/>
+  <circle cx="316" cy="184" r="15" fill="#222"/>
+  <circle cx="316" cy="184" r="6" fill="#8a8f98"/>
+  
+  <path d="M470 210 L486 100" stroke="#151515" stroke-width="5"/>
+  <circle cx="486" cy="98" r="6" fill="#151515"/>
+  
+  <g font-family="monospace" font-size="15" fill="#151515">
+    <text x="272" y="140">Камера</text>
+    <text x="60" y="230">Колёса</text>
+    <text x="205" y="310" font-size="13" fill="#f4f4f0">→</text>
+    <text x="360" y="238" font-size="13">Корпус</text>
+    <text x="20" y="395" font-size="13">Схема по исходному фото · оригинал не публикуется</text>
+  </g>
+</svg>
