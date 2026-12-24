@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Робот-вездеход — интерактивная 3D-демонстрация</title>
+  <meta name="description" content="Индивидуальное задание по практике: 3D-модель робота-вездехода и интерактивный просмотр на Model Viewer.">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="https://unpkg.com/@google/model-viewer@4.0.0/dist/model-viewer.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">◈</span>
+        <span>3D / ПРАКТИКА</span>
+      </a>
+      <nav class="nav" aria-label="Навигация">
+        <a href="#viewer">Просмотр</a>
+        <a href="#about">О модели</a>
+        <a href="#details">Детали</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="kicker">ИНДИВИДУАЛЬНОЕ ЗАДАНИЕ · ВЕБ-СТРАНИЦА С 3D-ОБЪЕКТОМ</p>
+        <h1>Робот-вездеход</h1>
+        <p class="lead">Модель собрана вручную из геометрических элементов по выданному изображению: жёлтый корпус с чёрными полосами, четыре массивных колеса, камера на стойке и антенна. Поворачивайте, увеличивайте и изучайте детали.</p>
+        <p class="note">Упрощённая low-poly модель. Точные размеры и характеристики, которых нет в исходных данных, не выдумывались.</p>
+      </div>
+      <div class="hero-ref">
+        <img src="images/reference.svg?v=2" alt="Схематичное изображение робота-вездехода по исходному фото">
+        <span class="ref-cap">Исходное фото публикуется только как схема — без разрешения на публикацию оригинал не используется</span>
+      </div>
+    </section>
+
+    <section class="section" id="viewer">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">ИНТЕРАКТИВНЫЙ ПРОСМОТР</p>
+            <h2>Поверните модель</h2>
+          </div>
+          <p class="section-lead">Перетаскивайте мышью или пальцем, чтобы вращать; колесо мыши или жест — чтобы масштабировать. Кнопки ниже меняют ракурс камеры.</p>
+        </div>
+
+        <div class="viewer-layout">
+          <div class="viewer-box">
+            <div class="loading" id="loading" role="status" aria-live="polite">
+              <div class="loading-text">Загрузка модели… <span id="progressValue">0%</span></div>
+              <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+            </div>
+
+            <model-viewer
+              id="rover"
+              src="models/object.glb"
+              alt="3D-модель робота-вездехода"
+              camera-controls
+              loading="eager"
+              camera-orbit="35deg 75deg 2m"
+              min-camera-orbit="auto 20deg 0.9m"
+              max-camera-orbit="auto 160deg 4m"
+              field-of-view="40deg"
+              auto-rotate
+              auto-rotate-delay="1500"
+              rotation-per-second="25deg"
+              shadow-intensity="0.8"
+              exposure="1"
+              interaction-prompt="auto"
+              ar-status="not-presenting">
+
+              <button class="hotspot" slot="hotspot-camera" data-title="Камера — получение изображения"
+                data-position="0 0.67 0.27" data-normal="0 0 1" data-visibility-attribute="visible">1</button>
+              <button class="hotspot" slot="hotspot-wheels" data-title="Колёса — передвижение"
+                data-position="0.42 0.16 0.30" data-normal="1 0 0" data-visibility-attribute="visible">2</button>
+              <button class="hotspot" slot="hotspot-body" data-title="Корпус — электроника и аккумуляторы"
+                data-position="0 0.31 0.38" data-normal="0 0 1" data-visibility-attribute="visible">3</button>
+            </model-viewer>
+          </div>
+
+          <aside class="controls" aria-label="Управление камерой">
+            <h3>Управление</h3>
+            <p class="controls-hint">Вращение — перетаскиванием. Масштаб — колесом мыши или двумя пальцами.</p>
+            <button type="button" class="btn" id="rotateBtn" aria-pressed="true">⏸ Автовращение: вкл.</button>
+            <div class="control-group">
+              <span class="group-label">Ракурсы</span>
+              <button type="button" class="btn" data-view="front">Спереди</button>
+              <button type="button" class="btn" data-view="side">Сбоку</button>
+              <button type="button" class="btn" data-view="top">Сверху</button>
+            </div>
+            <button type="button" class="btn btn-accent" id="resetBtn">↺ Сбросить камеру</button>
+            <p class="controls-foot">Информационные точки 1–3 на модели открываются по клику.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="about">
+      <div class="wrap">
+        <p class="kicker">О МОДЕЛИ</p>
+        <h2>Из чего собрано</h2>
+        <div class="cards">
+          <article class="card"><span>01</span><h3>Корпус</h3><p>Основной корпус и верхняя панель с чередующимися жёлто-чёрными полосами.</p></article>
+          <article class="card"><span>02</span><h3>Колёса</h3><p>Четыре колеса с отдельными ступицами — передвижение по разным поверхностям.</p></article>
+          <article class="card"><span>03</span><h3>Камера</h3><p>Белый корпус камеры на стойке, объектив и антенна.</p></article>
+          <article class="card"><span>04</span><h3>Цвета</h3><p>Жёлтый, чёрный и белый — как в исходном задании.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="details">
+      <div class="wrap">
+        <p class="kicker">ИНФОРМАЦИОННЫЕ ТОЧКИ</p>
+        <h2>Три детали модели</h2>
+        <div class="cards">
+          <article class="card"><span>1</span><h3>Камера</h3><p>Получение изображения окружающей среды.</p></article>
+          <article class="card"><span>2</span><h3>Колёса</h3><p>Передвижение по различным поверхностям.</p></article>
+          <article class="card"><span>3</span><h3>Основной корпус</h3><p>Размещение электроники и аккумуляторов.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Индивидуальное задание по производственной практике · Робот-вездеход · Модель и страница собраны вручную.</p>
+      <p><a href="README.md">README.md</a> — структура проекта и ссылки на публикацию.</p>
+    </div>
+  </footer>
+</body>
+</html>
