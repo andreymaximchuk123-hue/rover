@@ -1,0 +1,302 @@
+{
+  "meta": {
+    "format_version": "1.17.4",
+    "model_format": "free"
+  },
+  "name": "object",
+  "elements": [
+    {
+      "name": "Основной корпус",
+      "from": [
+        -0.25,
+        0.175,
+        -0.375
+      ],
+      "to": [
+        0.25,
+        0.425,
+        0.375
+      ],
+      "color": "#ffc700",
+      "fill": true,
+      "visibility": true,
+      "locked": false
+    },
+    {
+      "name": "Верхняя панель",
+      "from": [
+        -0.25,
+        0.43,
+        -0.325
+      ],
+      "to": [
+        0.25,
+        0.46,
+        0.325
+      ],
+      "color": "#151515",
+      "fill": true,
+      "visibility": true,
+      "locked": false
+    },
+    {
+      "name": "Полоса 1",
+      "from": [
+        -0.25,
+        0.461,
+        -0.305
+      ],
+      "to": [
+        0.25,
+        0.469,
+        -0.215
+      ],
+      "color": "#ffc700",
+      "fill": true,
+      "visibility": true,
+      "locked": false
+    },
+    {
+      "name": "Полоса 2",
+      "from": [
+        -0.25,
+        0.461,
+        -0.175
+      ],
+      "to": [
+        0.25,
+        0.469,
+        -0.085
+      ],
+      "color": "#ffc700",
+      "fill": true,
+      "visibility": true,
+      "locked": false
+    },
+    {
+      "name": "Полоса 3",
+      "from": [
+        -0.25,
+        0.461,
+        -0.045
+      ],
+      "to": [
+        0.25,
+        0.469,
+        0.045
+      ],
+      "color": "#ffc700",
+      "fill": true,
+      "visibility": true,
+      "locked": false
+    },
+    {
+      "name": "Полоса 4",
+      "from": [
+        -0.25,
+        0.461,
+        0.085
+      ],
+      "to": [
+        0.25,
+        0.469,
+        0.175
+      ],
+      "color": "#ffc700",
+      "fill": true,
+      "visibility": true,
+      "locked": false
+    },
+    {
+      "name": "Полоса 5",
+      "from": [
+        -0.25,
+        0.461,
+        0.215
+      ],
+      "to": [
+        0.25,
+        0.469,
+        0.305
+      ],
+      "color": "#ffc700",
+      "fill": true,
+      "visibility": true,
+      "locked": false
+    },
+    {
+      "name": "Колесо переднее левое",
+      "from": [
+        -0.42,
+        0.0,
+        0.14
+      ],
+      "to": [
+        -0.3,
+        0.32,
+        0.46
+      ],
+      "color": "#222222",
+      "fill": true,
+      "visibility": true,
+      "locked": false
+    },
+    {
+      "name": "Колесо переднее правое",
+      "from": [
+        0.3,
+        0.0,
+        0.14
+      ],
+      "to": [
+        0.42,
+        0.32,
+        0.46
+      ],
+      "color": "#222222",
+      "fill": true,
+      "visibility": true,
+      "locked": false
+    },
+    {
+      "name": "Колесо заднее левое",
+      "from": [
+        -0.42,
+        0.0,
+        -0.46
+      ],
+      "to": [
+        -0.3,
+        0.32,
+        -0.14
+      ],
+      "color": "#222222",
+      "fill": true,
+      "visibility": true,
+      "locked": false
+    },
+    {
+      "name": "Колесо заднее правое",
+      "from": [
+        0.3,
+        0.0,
+        -0.46
+      ],
+      "to": [
+        0.42,
+        0.32,
+        -0.14
+      ],
+      "color": "#222222",
+      "fill": true,
+      "visibility": true,
+      "locked": false
+    },
+    {
+      "name": "Стойка камеры",
+      "from": [
+        -0.025,
+        0.465,
+        0.175
+      ],
+      "to": [
+        0.025,
+        0.665,
+        0.225
+      ],
+      "color": "#7a7f86",
+      "fill": true,
+      "visibility": true,
+      "locked": false
+    },
+    {
+      "name": "Корпус камеры",
+      "from": [
+        -0.06,
+        0.615,
+        0.15
+      ],
+      "to": [
+        0.06,
+        0.715,
+        0.25
+      ],
+      "color": "#f2f2ec",
+      "fill": true,
+      "visibility": true,
+      "locked": false
+    },
+    {
+      "name": "Объектив",
+      "from": [
+        -0.015,
+        0.63,
+        0.23
+      ],
+      "to": [
+        0.015,
+        0.7,
+        0.3
+      ],
+      "color": "#222222",
+      "fill": true,
+      "visibility": true,
+      "locked": false
+    },
+    {
+      "name": "Антенна",
+      "from": [
+        0.194,
+        0.47,
+        -0.306
+      ],
+      "to": [
+        0.206,
+        0.62,
+        -0.294
+      ],
+      "color": "#151515",
+      "fill": true,
+      "visibility": true,
+      "locked": false
+    },
+    {
+      "name": "Бампер передний",
+      "from": [
+        -0.26,
+        0.21,
+        0.37
+      ],
+      "to": [
+        0.26,
+        0.27,
+        0.41
+      ],
+      "color": "#7a7f86",
+      "fill": true,
+      "visibility": true,
+      "locked": false
+    },
+    {
+      "name": "Бампер задний",
+      "from": [
+        -0.26,
+        0.21,
+        -0.41
+      ],
+      "to": [
+        0.26,
+        0.27,
+        -0.37
+      ],
+      "color": "#7a7f86",
+      "fill": true,
+      "visibility": true,
+      "locked": false
+    }
+  ],
+  "groups": [],
+  "textures": [],
+  "animations": [],
+  "variables": {}
+}
